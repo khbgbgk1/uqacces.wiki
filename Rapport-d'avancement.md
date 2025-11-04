@@ -31,3 +31,4 @@ Pour cette version nous avons implémenté :
 ### Version Polish
 Ce qui n'est pas indispensable à l'application mais qui serait une belle amélioration : 
 - Création d'un itinéraire d'hiver (Pour l'instant inutile car uniquement pavillon principal)
+- Ajout des autres bâtiments
