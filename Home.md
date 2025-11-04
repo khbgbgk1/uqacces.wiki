@@ -1,1 +1,1 @@
-Welcome to the UQACCES wiki!
+Bienvenu sur le wiki d'UQACCES!
