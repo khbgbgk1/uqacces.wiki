@@ -29,6 +29,7 @@ Pour cette version nous avons implémenté :
 - Fonction de partage d'itinéraire (Logique)
 - Mode anglais et français
 - Tests unitaires et d'intégration
+- Ajout d'un logo
 
 
 ### Version Polish
