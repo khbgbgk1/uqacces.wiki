@@ -18,6 +18,7 @@ Pour cette version nous avons implémenté :
 - Création de la logique de chemin A*
 - La liste des lieux d'intérêts (Logique) du P1
 - La liste des salles des professeurs (Logique) du P1
+- Ajout d'une boussole pour aider à se repérer
 
 
 
