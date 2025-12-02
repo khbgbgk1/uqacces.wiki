@@ -1,7 +1,7 @@
 [Home](https://github.com/khbgbgk1/uqacces/wiki)
 # Présentation du projet
 
-### Stade du projet : Alpha
+### Stade du projet : Béta
 
 UQACCES est une application qui a pour objectif de rendre la navigation au sein de l'Université du Québec à Chicoutimi (UQAC) la plus simple possible. L'idée est de permettre à l'utilisateur de pouvoir se rendre d'un point A à un point B en fonction de l'endroit, de la salle où il souhaite se rendre.
 
