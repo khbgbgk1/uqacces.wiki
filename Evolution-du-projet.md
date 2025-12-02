@@ -2,4 +2,4 @@
 # Evolution du projet
 
 
-Pour l'instant aucun changement n'est prévu par rapport à ce qui a été présenté. Il reste tout de même une incertitude quant à l'implémentation de la localisation précise qui semble complexe.
+Pour la version béta, nous nous sommes concentrés uniquement sur l'étage P1 du pavillon principal de l'UQAC et non des 5 étages. Nous n'avons pas pu implémenter la localisation précise. Nous avons donc décidé de le remplacer par une boussole.
